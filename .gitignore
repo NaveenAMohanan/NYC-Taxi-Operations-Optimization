@@ -1,0 +1,3 @@
+trip_records/ 
+*.parquet 
+*.shp 
